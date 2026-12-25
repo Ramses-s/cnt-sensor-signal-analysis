@@ -2,7 +2,9 @@
 
 [English](README.md) · **Español**
 
-Propuse desarrollar un sensor resistivo de nanotubos de carbono como proyecto final de Física en la UNAM. El laboratorio proporcionó los materiales y me apoyó con la preparación y el seguimiento experimental. Aquí presento la parte de análisis de datos que trabajé en Python.
+Propuse desarrollar un sensor resistivo de nanotubos de carbono como proyecto final de Física en la UNAM
+El laboratorio proporcionó los materiales y me apoyó con la preparación y el seguimiento experimental. 
+Aquí presento la parte de análisis de datos que trabajé en Python:
 
 ## ¿Cómo distinguir un pico aislado de un cambio sostenido?
 
